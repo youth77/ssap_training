@@ -1,0 +1,34 @@
+# 비밀 정보 (API 키 등)
+.env
+.env.*
+!.env.example
+settings.json
+*.key
+*.pem
+
+# 원본·결과 영상 (개인정보가 담길 수 있고 용량이 큼)
+결과/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.mts
+*.wmv
+*.wav
+
+# Claude 앱이 자동으로 저장하는 폴더
+Claude outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 윈도우·편집기
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

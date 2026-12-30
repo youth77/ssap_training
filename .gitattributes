@@ -1,0 +1,5 @@
+# 윈도우 배치 파일의 줄바꿈(CRLF)과 모델 파일을 그대로 보존한다
+*.bat -text
+자동컷편집기/사용법.txt -text
+*.onnx binary
+*.ttf binary
